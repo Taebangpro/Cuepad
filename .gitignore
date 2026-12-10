@@ -1,0 +1,11 @@
+# Python bytecode and local environments
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Windows and Word temporary files
+Thumbs.db
+Desktop.ini
+~$*.docx
